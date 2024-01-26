@@ -88,3 +88,14 @@ VACD 는 사용자가 노드를 두고, 그 노드를 기준으로 Decomposition
 
 Renderer 설정 및 Volume Maximize Approximate Convex Hull (논문 알고리즘) 의 Intermediate Hull 까지 구현 완료.
 Intermediate Hull 의 Normal 들을 이용하여 k-dop 구현 진행중...
+
+### Off-line Mesh Preparation
+- [ ] Convex Hull Algorithm Implementation
+- [ ] Create 3D Voronoi Cells
+- [ ] Mesh Clipping with 3D Voronoi Cells
+- [ ] Convex Fitting Test
+- [ ] Test Convex Decomposition with various models
+
+### Real-time fracturing
+- [ ] Generating Fracture Pattern
+- [ ] Intersection Testing
